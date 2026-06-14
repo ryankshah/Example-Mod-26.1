@@ -1,4 +1,7 @@
 {
   "item.examplemod.iron_stick": "Iron Stick",
-  "itemGroup.examplemod.tab": "Example Mod Items"
+  "item.examplemod.new_dirt": "New Dirt",
+  "block.examplemod.new_dirt": "New Dirt",
+  "itemGroup.examplemod.tab": "Example Mod Items",
+  "itemGroup.examplemod.blocks_tab": "Example Mod Blocks"
 }

@@ -24,5 +24,16 @@ public class CreativeTabRegistry {
                     .build()
             );
 
+    public static final RegistryObject<CreativeModeTab, CreativeModeTab> BLOCKS_TAB =
+            CREATIVE_MODE_TABS.register(Constants.MOD_ID + "_blocks_tab", () ->
+                    CreativeModeTab.builder(CreativeModeTab.Row.TOP, 1)
+                            .icon(() -> new ItemStack(BlockRegistry.NEW_DIRT.get()))
+                            .displayItems((params, output) -> {
+                                output.accept(BlockRegistry.NEW_DIRT.get());
+                            })
+                            .title(Component.translatable("itemGroup." + Constants.MOD_ID + ".blocks_tab"))
+                            .build()
+            );
+
     public static void init() {}
 }
