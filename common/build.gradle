@@ -30,9 +30,15 @@ configurations {
     }
 }
 
+sourceSets.main.resources {
+    srcDir file('../common/src/generated/resources').getAbsolutePath()
+}
+
 artifacts {
     commonJava sourceSets.main.java.sourceDirectories.singleFile
-    commonResources sourceSets.main.resources.sourceDirectories.singleFile
+    for (def dir : sourceSets.main.resources.sourceDirectories.files) {
+        commonResources dir
+    }
 }
 
 // Implement mcgradleconventions loader attribute
